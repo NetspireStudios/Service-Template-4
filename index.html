@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>(Company Title) | Professional Cleaning Services</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2e6b48",
+                        "background-light": "#f6f7f7",
+                        "background-dark": "#151d18",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .stagger-grid > div:nth-child(even) { transform: translateY(2rem); }
+        .dropdown:hover .dropdown-menu { opacity: 1; visibility: visible; transform: translateY(0); }
+        .dropdown-menu { opacity: 0; visibility: hidden; transform: translateY(-10px); transition: all 0.2s ease; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full border-b border-primary/10 bg-background-light/80 backdrop-blur-md dark:bg-background-dark/80">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex h-16 items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="flex items-center justify-center bg-primary rounded p-1">
+<span class="material-symbols-outlined text-white">cleaning_services</span>
+</div>
+<span class="text-xl font-extrabold tracking-tight text-primary">(Company Title)</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="index.html">Home</a>
+<div class="dropdown relative group">
+<a class="text-sm font-semibold hover:text-primary transition-colors cursor-pointer flex items-center gap-1">Services <span class="material-symbols-outlined text-sm group-hover:rotate-180 transition-transform">expand_more</span></a>
+<div class="dropdown-menu absolute left-0 top-full pt-2">
+<div class="bg-white dark:bg-slate-800 shadow-xl rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden min-w-[200px]">
+<a class="block px-5 py-3 hover:bg-primary hover:text-white transition-colors text-sm font-medium border-b border-slate-100 dark:border-slate-700 last:border-0" href="service1.html">Service 1</a>
+<a class="block px-5 py-3 hover:bg-primary hover:text-white transition-colors text-sm font-medium border-b border-slate-100 dark:border-slate-700 last:border-0" href="service2.html">Service 2</a>
+<a class="block px-5 py-3 hover:bg-primary hover:text-white transition-colors text-sm font-medium" href="service3.html">Service 3</a>
+</div>
+</div>
+</div>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="index.html#about">About</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="index.html#contact">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden sm:flex items-center justify-center rounded bg-primary px-5 py-2 text-sm font-bold text-white hover:bg-primary/90 transition-all">
+                    Book Now
+                </button>
+</div>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-16 pb-20 lg:pt-24 lg:pb-32">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-background-light via-background-light/95 to-transparent z-10"></div>
+<div class="w-full h-full bg-center bg-cover" style="background-image: url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1920');"></div>
+</div>
+<div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid lg:grid-cols-2 gap-12 items-center">
+<div class="max-w-2xl">
+<span class="inline-flex items-center rounded-full bg-primary/10 px-3 py-1 text-xs font-bold text-primary mb-6 uppercase tracking-wider">Professional Cleaning</span>
+<h1 class="text-5xl lg:text-7xl font-black leading-tight tracking-tighter text-slate-900 mb-6">
+                        Your Space, <span class="text-primary">Spotlessly Clean.</span>
+</h1>
+<p class="text-lg text-slate-600 mb-10 leading-relaxed">
+                        Trust (Company Title) for reliable, thorough cleaning services. We bring professional care to homes and businesses.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="flex items-center justify-center rounded-lg bg-primary px-8 py-4 text-base font-bold text-white shadow-xl shadow-primary/20 hover:translate-y-[-2px] transition-all">
+                            Book Now
+                        </button>
+<a href="#services" class="flex items-center justify-center rounded-lg bg-white border border-slate-200 px-8 py-4 text-base font-bold text-slate-900 hover:bg-slate-50 transition-all">
+                            Our Services
+                        </a>
+</div>
+</div>
+<div class="lg:justify-self-end w-full max-w-md">
+<div class="rounded-xl border border-white/50 bg-white/80 p-8 shadow-2xl backdrop-blur-xl">
+<h3 class="text-xl font-bold mb-2">Quick Estimate</h3>
+<p class="text-sm text-slate-500 mb-6">Get an instant quote for your space.</p>
+<div class="space-y-4">
+<div>
+<label class="text-xs font-bold uppercase text-slate-400 mb-1 block">Service Type</label>
+<select class="w-full rounded border-slate-200 focus:border-primary focus:ring-primary">
+<option>Service 1</option>
+<option>Service 2</option>
+<option>Service 3</option>
+</select>
+</div>
+<div>
+<label class="text-xs font-bold uppercase text-slate-400 mb-1 block">Square Footage</label>
+<input class="w-full rounded border-slate-200 focus:border-primary focus:ring-primary" placeholder="e.g. 2500" type="number"/>
+</div>
+<button class="w-full rounded bg-primary py-3 text-sm font-bold text-white hover:bg-primary/90 transition-colors">
+                                Get Quote
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Key Statistics Section -->
+<section class="py-16 bg-primary text-white">
+<div class="max-w-7xl mx-auto px-4">
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+<div class="p-4">
+<div class="text-4xl lg:text-5xl font-black mb-2">10k+</div>
+<div class="text-sm font-bold uppercase tracking-widest opacity-80">Homes Cleaned</div>
+</div>
+<div class="p-4">
+<div class="text-4xl lg:text-5xl font-black mb-2">500+</div>
+<div class="text-sm font-bold uppercase tracking-widest opacity-80">Happy Clients</div>
+</div>
+<div class="p-4">
+<div class="text-4xl lg:text-5xl font-black mb-2">99%</div>
+<div class="text-sm font-bold uppercase tracking-widest opacity-80">Satisfaction</div>
+</div>
+<div class="p-4">
+<div class="text-4xl lg:text-5xl font-black mb-2">12+</div>
+<div class="text-sm font-bold uppercase tracking-widest opacity-80">Years Experience</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section id="about" class="py-24 bg-background-light">
+<div class="max-w-7xl mx-auto px-4">
+<div class="text-center max-w-3xl mx-auto mb-20">
+<h2 class="text-4xl font-black tracking-tight mb-4 text-slate-900">Why (Company Title)?</h2>
+<p class="text-slate-600">Professional cleaning you can trust. We deliver consistent, high-quality results every time.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8 pb-12 stagger-grid">
+<div class="bg-white p-10 rounded-xl border border-slate-200 shadow-sm hover:shadow-2xl hover:-translate-y-1 transition-all group">
+<div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">verified_user</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Trusted & Insured</h3>
+<p class="text-slate-600 leading-relaxed">All our cleaners are vetted, insured, and trained to the highest standards for your peace of mind.</p>
+</div>
+<div class="bg-white p-10 rounded-xl border border-slate-200 shadow-sm hover:shadow-2xl hover:-translate-y-1 transition-all group">
+<div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">schedule</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Reliable & Punctual</h3>
+<p class="text-slate-600 leading-relaxed">We show up on time, every time. Flexible scheduling to fit your busy life.</p>
+</div>
+<div class="bg-white p-10 rounded-xl border border-slate-200 shadow-sm hover:shadow-2xl hover:-translate-y-1 transition-all group">
+<div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">eco</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Eco-Friendly</h3>
+<p class="text-slate-600 leading-relaxed">We use safe, eco-friendly products that are effective and gentle on your home and the environment.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Simple Process & Professional Team -->
+<section class="py-24 bg-white">
+<div class="max-w-7xl mx-auto px-4">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<!-- Simple Process -->
+<div>
+<h2 class="text-4xl font-black tracking-tight mb-6 text-slate-900">Our Simple Process</h2>
+<p class="text-slate-600 mb-10 leading-relaxed">Getting a spotless space has never been easier. We've streamlined everything so you can book with confidence and enjoy results without the hassle.</p>
+<div class="space-y-8">
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary font-black">1</div>
+<div>
+<h3 class="font-bold text-slate-900 mb-1">Contact Us</h3>
+<p class="text-slate-600 text-sm">Reach out by phone, email, or our quick quote form. Tell us about your space and cleaning needs.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary font-black">2</div>
+<div>
+<h3 class="font-bold text-slate-900 mb-1">Get Your Quote</h3>
+<p class="text-slate-600 text-sm">We'll provide a transparent, no-obligation quote tailored to your specific requirements.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary font-black">3</div>
+<div>
+<h3 class="font-bold text-slate-900 mb-1">Schedule Your Service</h3>
+<p class="text-slate-600 text-sm">Pick a date and time that works for you. We're flexible and work around your schedule.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary font-black">4</div>
+<div>
+<h3 class="font-bold text-slate-900 mb-1">Enjoy the Results</h3>
+<p class="text-slate-600 text-sm">Our team arrives, does the job right, and leaves your space sparkling. It's that simple.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Professional Team -->
+<div>
+<h2 class="text-4xl font-black tracking-tight mb-6 text-slate-900">A Professional Team You Can Trust</h2>
+<p class="text-slate-600 mb-8 leading-relaxed">Every member of our cleaning team is carefully selected, thoroughly trained, and committed to delivering exceptional results. We don't just hire cleaners—we build a team of professionals who take pride in their work.</p>
+<div class="space-y-6">
+<div class="flex items-start gap-4 p-4 rounded-xl bg-slate-50 border border-slate-100">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-primary">verified</span>
+</div>
+<div>
+<h3 class="font-bold text-slate-900 mb-1">Vetted & Background-Checked</h3>
+<p class="text-slate-600 text-sm">All team members undergo comprehensive background checks and reference verification before joining.</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-4 rounded-xl bg-slate-50 border border-slate-100">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-primary">school</span>
+</div>
+<div>
+<h3 class="font-bold text-slate-900 mb-1">Trained & Certified</h3>
+<p class="text-slate-600 text-sm">Ongoing training ensures our team uses the latest techniques and eco-friendly products effectively.</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-4 rounded-xl bg-slate-50 border border-slate-100">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-primary">shield</span>
+</div>
+<div>
+<h3 class="font-bold text-slate-900 mb-1">Insured & Bonded</h3>
+<p class="text-slate-600 text-sm">Full insurance and bonding protect you and your property. Your peace of mind matters to us.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Overview -->
+<section id="services" class="py-24 bg-slate-900 text-white">
+<div class="max-w-7xl mx-auto px-4">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+<div class="max-w-xl">
+<h2 class="text-4xl font-black tracking-tight mb-4">Our Services</h2>
+<p class="text-slate-400">Professional cleaning solutions for your home and business.</p>
+</div>
+</div>
+<div class="grid md:grid-cols-3 gap-6">
+<a href="service1.html" class="relative group overflow-hidden rounded-xl aspect-[4/5] shadow-lg block">
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent z-10"></div>
+<div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition-transform duration-700" style="background-image: url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=800');"></div>
+<div class="absolute bottom-0 left-0 p-8 z-20">
+<h3 class="text-2xl font-bold mb-2">Service 1</h3>
+<p class="text-slate-300 text-sm mb-4">Professional cleaning for your space.</p>
+<span class="material-symbols-outlined text-primary">arrow_forward</span>
+</div>
+</a>
+<a href="service2.html" class="relative group overflow-hidden rounded-xl aspect-[4/5] shadow-lg block">
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent z-10"></div>
+<div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition-transform duration-700" style="background-image: url('https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800');"></div>
+<div class="absolute bottom-0 left-0 p-8 z-20">
+<h3 class="text-2xl font-bold mb-2">Service 2</h3>
+<p class="text-slate-300 text-sm mb-4">Thorough cleaning solutions.</p>
+<span class="material-symbols-outlined text-primary">arrow_forward</span>
+</div>
+</a>
+<a href="service3.html" class="relative group overflow-hidden rounded-xl aspect-[4/5] shadow-lg block">
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent z-10"></div>
+<div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition-transform duration-700" style="background-image: url('https://images.unsplash.com/photo-1563453392212-326f5e854473?w=800');"></div>
+<div class="absolute bottom-0 left-0 p-8 z-20">
+<h3 class="text-2xl font-bold mb-2">Service 3</h3>
+<p class="text-slate-300 text-sm mb-4">Specialized cleaning services.</p>
+<span class="material-symbols-outlined text-primary">arrow_forward</span>
+</div>
+</a>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-24 bg-slate-50 border-y border-slate-200 overflow-hidden">
+<div class="max-w-7xl mx-auto px-4">
+<h2 class="text-3xl font-black text-center mb-16">What Our Clients Say</h2>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-white p-8 rounded-2xl shadow-xl border border-slate-100 relative">
+<div class="flex text-yellow-400 mb-4">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="text-slate-600 mb-8 italic">"(Testimonial placeholder - replace with client feedback.)"</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center"><span class="material-symbols-outlined text-primary">person</span></div>
+<div>
+<h4 class="font-bold text-slate-900 text-sm">(Client Name)</h4>
+<p class="text-slate-500 text-xs">(Client Title)</p>
+</div>
+</div>
+</div>
+<div class="bg-white p-8 rounded-2xl shadow-xl border border-slate-100 relative md:translate-y-6">
+<div class="flex text-yellow-400 mb-4">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="text-slate-600 mb-8 italic">"(Testimonial placeholder - replace with client feedback.)"</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center"><span class="material-symbols-outlined text-primary">person</span></div>
+<div>
+<h4 class="font-bold text-slate-900 text-sm">(Client Name)</h4>
+<p class="text-slate-500 text-xs">(Client Title)</p>
+</div>
+</div>
+</div>
+<div class="bg-white p-8 rounded-2xl shadow-xl border border-slate-100 relative">
+<div class="flex text-yellow-400 mb-4">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="text-slate-600 mb-8 italic">"(Testimonial placeholder - replace with client feedback.)"</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center"><span class="material-symbols-outlined text-primary">person</span></div>
+<div>
+<h4 class="font-bold text-slate-900 text-sm">(Client Name)</h4>
+<p class="text-slate-500 text-xs">(Client Title)</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section id="contact" class="py-24 bg-white">
+<div class="max-w-7xl mx-auto px-4">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-black tracking-tight mb-4">Contact Us</h2>
+<p class="text-slate-600 max-w-2xl mx-auto">Get in touch for a free quote or to schedule your cleaning service.</p>
+</div>
+<div class="max-w-2xl mx-auto bg-slate-50 rounded-2xl p-8 md:p-12 border border-slate-200">
+<form class="space-y-6">
+<div>
+<label class="text-sm font-bold text-slate-700 mb-2 block">Name</label>
+<input class="w-full rounded border-slate-200 focus:border-primary focus:ring-primary" placeholder="Your name" type="text"/>
+</div>
+<div>
+<label class="text-sm font-bold text-slate-700 mb-2 block">Email</label>
+<input class="w-full rounded border-slate-200 focus:border-primary focus:ring-primary" placeholder="your@email.com" type="email"/>
+</div>
+<div>
+<label class="text-sm font-bold text-slate-700 mb-2 block">Phone</label>
+<input class="w-full rounded border-slate-200 focus:border-primary focus:ring-primary" placeholder="(555) 123-4567" type="tel"/>
+</div>
+<div>
+<label class="text-sm font-bold text-slate-700 mb-2 block">Message</label>
+<textarea class="w-full rounded border-slate-200 focus:border-primary focus:ring-primary" placeholder="Tell us about your cleaning needs..." rows="4"></textarea>
+</div>
+<button class="w-full rounded-lg bg-primary py-4 text-base font-bold text-white hover:bg-primary/90 transition-colors">
+                    Send Message
+                </button>
+</form>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 bg-primary relative overflow-hidden">
+<div class="absolute inset-0 opacity-10">
+<svg class="h-full w-full" fill="none" preserveaspectratio="none" viewbox="0 0 100 100">
+<path d="M0 100 L100 0 L100 100 Z" fill="white"></path>
+</svg>
+</div>
+<div class="max-w-7xl mx-auto px-4 relative z-10 text-center">
+<h2 class="text-4xl md:text-5xl font-black text-white mb-8 tracking-tighter">Ready for a Spotless Space?</h2>
+<p class="text-emerald-50 text-xl mb-12 max-w-2xl mx-auto opacity-90">Contact (Company Title) today for a free quote.</p>
+<a href="#contact" class="inline-block bg-white text-primary hover:bg-emerald-50 px-10 py-5 rounded-lg text-lg font-black transition-all shadow-2xl">
+                    Get My Free Quote
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-background-light pt-20 pb-10 border-t border-slate-200">
+<div class="max-w-7xl mx-auto px-4">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+<div>
+<div class="flex items-center gap-2 mb-6">
+<div class="flex items-center justify-center bg-primary rounded p-1">
+<span class="material-symbols-outlined text-white">cleaning_services</span>
+</div>
+<span class="text-xl font-extrabold tracking-tight text-primary">(Company Title)</span>
+</div>
+<p class="text-slate-500 mb-6 leading-relaxed">
+                    Professional cleaning services for your home and business.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded bg-slate-200 flex items-center justify-center hover:bg-primary hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="w-10 h-10 rounded bg-slate-200 flex items-center justify-center hover:bg-primary hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6">Services</h4>
+<ul class="space-y-4 text-sm text-slate-500">
+<li><a class="hover:text-primary transition-colors" href="service1.html">Service 1</a></li>
+<li><a class="hover:text-primary transition-colors" href="service2.html">Service 2</a></li>
+<li><a class="hover:text-primary transition-colors" href="service3.html">Service 3</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Company</h4>
+<ul class="space-y-4 text-sm text-slate-500">
+<li><a class="hover:text-primary transition-colors" href="#about">About Us</a></li>
+<li><a class="hover:text-primary transition-colors" href="#contact">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Newsletter</h4>
+<p class="text-sm text-slate-500 mb-4">Get updates and cleaning tips.</p>
+<form class="flex flex-col gap-2">
+<input class="rounded border-slate-200 text-sm focus:border-primary focus:ring-primary" placeholder="Your email" type="email"/>
+<button class="bg-primary text-white font-bold py-2 rounded text-sm hover:bg-primary/90 transition-colors">Subscribe</button>
+</form>
+</div>
+</div>
+<div class="pt-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-bold text-slate-400 uppercase tracking-widest">
+<p>© 2024 (Company Title). All rights reserved.</p>
+<div class="flex gap-8">
+<a class="hover:text-slate-900" href="#">Privacy Policy</a>
+<a class="hover:text-slate-900" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</body>
+</html>

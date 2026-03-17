@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Purely Polished | Modern High-Tech Cleaning</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2e6b48",
+                        "background-light": "#f6f7f7",
+                        "background-dark": "#151d18",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .stagger-grid > div:nth-child(even) { transform: translateY(2rem); }
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            animation: marquee 30s linear infinite;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full border-b border-primary/10 bg-background-light/80 backdrop-blur-md dark:bg-background-dark/80">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex h-16 items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="flex items-center justify-center bg-primary rounded p-1">
+<span class="material-symbols-outlined text-white">grid_view</span>
+</div>
+<span class="text-xl font-extrabold tracking-tight text-primary">Purely Polished</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">About</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Case Studies</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden sm:flex items-center justify-center rounded bg-primary px-5 py-2 text-sm font-bold text-white hover:bg-primary/90 transition-all">
+                    Book Now
+                </button>
+<div class="h-10 w-10 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20">
+<span class="material-symbols-outlined text-primary">person</span>
+</div>
+</div>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-16 pb-20 lg:pt-24 lg:pb-32">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-background-light via-background-light/95 to-transparent z-10"></div>
+<div class="w-full h-full bg-center bg-cover" data-alt="Modern minimalist office interior" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCJ1ArpCSfszaTRED8IbCmpVTsr5hgGToyy5wdGAPKR6fgpxtgzIbxgM8gogYmkxpz3RIvqEG3yPF_HLyUqUe33c1dYy53RaX18KYDmrICfZp2FW9BUShCCbdkfB4ZOvUBvmXM3FNi_WvimUWtEC9u4Dm6LEgC5CX0avgnBHHMuoxELAsdErRwRq0F10Eh-8l0gDCbQjPDATI7wxUsj65RF_faiBs3RFJ17kdEKoy02UpxlqOGClpYfupnj5a0_Mjj-595UFdoww0Q');"></div>
+</div>
+<div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid lg:grid-cols-2 gap-12 items-center">
+<div class="max-w-2xl">
+<span class="inline-flex items-center rounded-full bg-primary/10 px-3 py-1 text-xs font-bold text-primary mb-6 uppercase tracking-wider">High-Tech Cleaning Systems</span>
+<h1 class="text-5xl lg:text-7xl font-black leading-tight tracking-tighter text-slate-900 mb-6">
+                        The Standard for <span class="text-primary">Modern Hygiene.</span>
+</h1>
+<p class="text-lg text-slate-600 mb-10 leading-relaxed">
+                        Experience precision cleaning designed for high-performance spaces. We combine AI-driven scheduling with medical-grade sanitation protocols.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="flex items-center justify-center rounded-lg bg-primary px-8 py-4 text-base font-bold text-white shadow-xl shadow-primary/20 hover:translate-y-[-2px] transition-all">
+                            Book Now
+                        </button>
+<button class="flex items-center justify-center rounded-lg bg-white border border-slate-200 px-8 py-4 text-base font-bold text-slate-900 hover:bg-slate-50 transition-all">
+                            Our Services
+                        </button>
+</div>
+</div>
+<div class="lg:justify-self-end w-full max-w-md">
+<div class="rounded-xl border border-white/50 bg-white/80 p-8 shadow-2xl backdrop-blur-xl">
+<h3 class="text-xl font-bold mb-2">Quick Estimate</h3>
+<p class="text-sm text-slate-500 mb-6">Instant quote for your space in seconds.</p>
+<div class="space-y-4">
+<div>
+<label class="text-xs font-bold uppercase text-slate-400 mb-1 block">Space Type</label>
+<select class="w-full rounded border-slate-200 focus:border-primary focus:ring-primary">
+<option>Modern Office</option>
+<option>Residential Loft</option>
+<option>Industrial Lab</option>
+</select>
+</div>
+<div>
+<label class="text-xs font-bold uppercase text-slate-400 mb-1 block">Square Footage</label>
+<input class="w-full rounded border-slate-200 focus:border-primary focus:ring-primary" placeholder="e.g. 2500" type="number"/>
+</div>
+<button class="w-full rounded bg-primary py-3 text-sm font-bold text-white hover:bg-primary/90 transition-colors">
+                                Calculate Price
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Key Statistics Section -->
+<section class="py-16 bg-primary text-white">
+<div class="max-w-7xl mx-auto px-4">
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+<div class="p-4">
+<div class="text-4xl lg:text-5xl font-black mb-2">10k+</div>
+<div class="text-sm font-bold uppercase tracking-widest opacity-80">Homes Cleaned</div>
+</div>
+<div class="p-4">
+<div class="text-4xl lg:text-5xl font-black mb-2">500+</div>
+<div class="text-sm font-bold uppercase tracking-widest opacity-80">Professional Staff</div>
+</div>
+<div class="p-4">
+<div class="text-4xl lg:text-5xl font-black mb-2">99%</div>
+<div class="text-sm font-bold uppercase tracking-widest opacity-80">Satisfaction Rate</div>
+</div>
+<div class="p-4">
+<div class="text-4xl lg:text-5xl font-black mb-2">12+</div>
+<div class="text-sm font-bold uppercase tracking-widest opacity-80">Years Excellence</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Partner Logos Marquee -->
+<section class="py-12 bg-white overflow-hidden border-b border-slate-100">
+<div class="flex whitespace-nowrap animate-marquee">
+<div class="flex items-center gap-24 px-12">
+<span class="text-2xl font-black text-slate-300">TECHCO</span>
+<span class="text-2xl font-black text-slate-300">LUMINA</span>
+<span class="text-2xl font-black text-slate-300">VERIDIAN</span>
+<span class="text-2xl font-black text-slate-300">APEX</span>
+<span class="text-2xl font-black text-slate-300">NEXUS</span>
+<span class="text-2xl font-black text-slate-300">QUANTUM</span>
+<span class="text-2xl font-black text-slate-300">ORACLE</span>
+</div>
+<div class="flex items-center gap-24 px-12">
+<span class="text-2xl font-black text-slate-300">TECHCO</span>
+<span class="text-2xl font-black text-slate-300">LUMINA</span>
+<span class="text-2xl font-black text-slate-300">VERIDIAN</span>
+<span class="text-2xl font-black text-slate-300">APEX</span>
+<span class="text-2xl font-black text-slate-300">NEXUS</span>
+<span class="text-2xl font-black text-slate-300">QUANTUM</span>
+<span class="text-2xl font-black text-slate-300">ORACLE</span>
+</div>
+</div>
+</section>
+<!-- Why Choose Us with Staggered Grid -->
+<section class="py-24 bg-background-light">
+<div class="max-w-7xl mx-auto px-4">
+<div class="text-center max-w-3xl mx-auto mb-20">
+<h2 class="text-4xl font-black tracking-tight mb-4 text-slate-900">Why Purely Polished?</h2>
+<p class="text-slate-600">Our systematic approach ensures a level of cleanliness that traditional services simply can't match.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8 pb-12 stagger-grid">
+<!-- Card 1 -->
+<div class="bg-white p-10 rounded-xl border border-slate-200 shadow-sm hover:shadow-2xl hover:-translate-y-1 transition-all group">
+<div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">verified_user</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Hygienic</h3>
+<p class="text-slate-600 leading-relaxed">Medical-grade sanitation protocols using UV-C light and HEPA filtration to eliminate 99.9% of pathogens.</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-white p-10 rounded-xl border border-slate-200 shadow-sm hover:shadow-2xl hover:-translate-y-1 transition-all group">
+<div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">precision_manufacturing</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Reliable</h3>
+<p class="text-slate-600 leading-relaxed">Punctual, vetted professionals backed by real-time tracking and automated quality assurance checks.</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-white p-10 rounded-xl border border-slate-200 shadow-sm hover:shadow-2xl hover:-translate-y-1 transition-all group">
+<div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">eco</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Eco-Friendly</h3>
+<p class="text-slate-600 leading-relaxed">Zero-waste practices and 100% biodegradable, non-toxic solutions that are safe for your family and the planet.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Overview -->
+<section class="py-24 bg-slate-900 text-white">
+<div class="max-w-7xl mx-auto px-4">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+<div class="max-w-xl">
+<h2 class="text-4xl font-black tracking-tight mb-4">Engineered Services</h2>
+<p class="text-slate-400">Tailored cleaning solutions for every modern environment, from high-rise offices to smart homes.</p>
+</div>
+<button class="flex items-center gap-2 font-bold text-primary group">
+                    View All Services 
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+<div class="grid md:grid-cols-3 gap-6">
+<div class="relative group overflow-hidden rounded-xl aspect-[4/5] shadow-lg">
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent z-10"></div>
+<div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition-transform duration-700" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC_Xm2Hq1u67J9jZxMWgtI0lwLy1dwoPrEC1cknmwjGSuTY7NGzy0eMKCqMh47KgTsUqBSHhVFDyLoCCK2xMRlyl-KQbMaoGFhWNdl_VMpJmHzpkNYuDy_rFtvLNs3FH_DL5sX5vg9hoJyiE5-vLg0ATRPfaHdDYtfmxf4_OgiO5P038XWKmkuD6EzKzwESfn9rmVR_xLVz_3jZKR21UXHbuBFA_kGEo1FIwqGLwMpjURs9coSO-5jLFVohr13YA3V26SUvy8CaZrQ');"></div>
+<div class="absolute bottom-0 left-0 p-8 z-20">
+<h3 class="text-2xl font-bold mb-2">Residential</h3>
+<p class="text-slate-300 text-sm mb-4">Deep cleaning for luxury apartments and smart homes.</p>
+<span class="material-symbols-outlined text-primary">arrow_forward</span>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-xl aspect-[4/5] shadow-lg">
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent z-10"></div>
+<div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition-transform duration-700" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDhhueK9jGdlC5ZhsZqklIWPy925S9YRYOoQds7qJMq_uWxN6GrdDDvrNlB3Lvf7STl2MVbfgMb9tUadlIPBCHyLcl1tje0URET4H80K7sy6PdbBhwhPTpV7sYrSEnChvtTGoXWnJ47AvMKkppqNZNjIaFypzzfHtEu_rjEmQZGU4JlxPDT2MnFGqiuyRM9fRIX4R2aqmwOSQ355yJ8eTqS8ntKjaulJeFA01j13mwkzpoVB8_6kISpgBnKM4qVsodNnqUe4QVdr-U');"></div>
+<div class="absolute bottom-0 left-0 p-8 z-20">
+<h3 class="text-2xl font-bold mb-2">Commercial</h3>
+<p class="text-slate-300 text-sm mb-4">Scalable hygiene solutions for modern workspaces.</p>
+<span class="material-symbols-outlined text-primary">arrow_forward</span>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-xl aspect-[4/5] shadow-lg">
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent z-10"></div>
+<div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition-transform duration-700" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA1Dg3T1xsRmM-AWRQaspUehokFpvA_P9aGTJnc4brWdcR-VGn8IQKVQ6YUx1OhWB8RLTf95vOK_OMG4e27suOBlMkX4bIkmBYwnT9DsEP6qHMqngXtySHNmnjc7iTrf3D8mREzuCufxFVuHHiW4cW2hWR-jyU7NAS_yYVqW55yiCeceT03apQuJsLK3AzoFVyoSBI3Nc2rNqJZW8kj37UNl6nH5Xwt3ryIw7UkgtFQF8iujOlj2aCE9k4clAzn3NQVHLsw01y2x9w');"></div>
+<div class="absolute bottom-0 left-0 p-8 z-20">
+<h3 class="text-2xl font-bold mb-2">Specialized</h3>
+<p class="text-slate-300 text-sm mb-4">Industrial grade sanitation for labs and data centers.</p>
+<span class="material-symbols-outlined text-primary">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Case Study/Gallery Grid -->
+<section class="py-24 bg-white">
+<div class="max-w-7xl mx-auto px-4">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-black tracking-tight mb-4">Precision Results</h2>
+<p class="text-slate-600">Explore our gallery of recently serviced luxury and high-tech environments.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+<div class="md:col-span-2 md:row-span-2 group relative overflow-hidden rounded-xl">
+<img alt="Kitchen" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTDYdaBPvnGF3wWrWOd3EJuVJ6KAqWs8NDVPL9OID_8IlN-zjVLo8Z-GYNrxq2WkV6Ks24uj_owMSiNZiSvdS9zu6Knqfz9IzvcWnSOJDXEWFrVHYyQlpnjdxfXoZ1Ig36EycfBwTJJCJMyqynG06kLtNJ4duG7ZMaAP_EQkd6RXi3Hi8B2ws95OWzV3Y5EbvWGgPlV8F-FvjoRaTtlHOiJUynnrsKusEIINsMd2KoXYHeQi0Xpl60rt9OnQ754uXjKC9vqnkLKO8"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-bold border-2 border-white px-6 py-2">Luxury Kitchen Restoration</span>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl">
+<img alt="Living room" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5q6RwidnFWrbO8pBgmsW8PIFe6fY-i9A1KANDIgtpnXmbgCoZ3ty9NkOfylckABS0wsny5_9kblW5MyORCnMuyQ323usMTWuJoA9xi6oXI83lLE20VKw2NQtKM-nLj44moKCnz11sWTJv4rmEYjU7AY0VPqjcAteg9Ei82d5Sm1QB5LNXqUqNcVUJ75aWsu5aDtIJtQxNY7-h_9VKlyG3cSw7nRQF_sSmid7aofszV2DSsEDfctP_4yZcM0pHoylaRRBRNN2qGA4"/>
+</div>
+<div class="group relative overflow-hidden rounded-xl">
+<img alt="Meeting Room" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVk2KvLQKcAbvZL_2YTK8umyMyjtLOUrf8rq37__1W5KJz5AggtMWyeUKGCPkEZ6MH14pWEQu4NrvdFnz4oFVC8xsIi8mBVZMMNflIDTpVSD_14nbuI_fum9uifRj8359Y4XJGT8jvM_hLrjWNTxUeEpOhA7rtaa3yWl42np3kunVuE0TaWaRS2OPD2vtsv3Rxp8J-48wtb-RtaXqMrqIUMef7b1Owc8DGM-WMSsba2FZxLhoVLJN9WMpQRalOlg31oCiH7DmZyjo"/>
+</div>
+<div class="md:col-span-2 group relative overflow-hidden rounded-xl">
+<img alt="Modern Tech Office" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFvrUP7BMLKVOkbSBnvczw5idxE8BBesuIjJwf7fksPk38rD-JRkK1MaKIVio8o6_7iXlUT1emfyHjyIwTGEhgOiedJV-ZtzhJvCaf5BSC0ChHRNHpbKcKe7AaSD2ClSZX-P6-3BvxjmFwzgUVukfAiCDoIY9P4m7eWnHNwI-mGfXdx7CTe4DCSeEGQQbQupCVIXZ9SiJqvN6jp2lwhg5V4TdBDa3gLvW1mpxN2uILzrquC_kMoCvFzOn5ioX5glE1IqnvFFu1CsI"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-bold border-2 border-white px-6 py-2">Tech Hub Sanitation</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-24 bg-slate-50 border-y border-slate-200 overflow-hidden">
+<div class="max-w-7xl mx-auto px-4">
+<h2 class="text-3xl font-black text-center mb-16">Trusted by the Best</h2>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Testimonial 1 -->
+<div class="bg-white p-8 rounded-2xl shadow-xl border border-slate-100 relative">
+<div class="flex text-yellow-400 mb-4">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="text-slate-600 mb-8 italic">"The attention to detail is remarkable. As a tech company, we need medical-grade cleanliness, and they deliver every single time."</p>
+<div class="flex items-center gap-4">
+<img alt="Client" class="w-12 h-12 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnE0t1M3tIZJJngYnREeNA2qHHP9RLNWeFaib_HMfigpOhrjbf6BODavVUPrFlyA5_a4pleCFFueIQRtZYOVV76NEqZHIUrSqkyup4qjKm2WcwWrdyXNUnrCDqsv4MqbtX8eDOJVhVyuZOULQkoZbMdliA09fVKkQDkzCm3S91H5vZsDOcNyDPjUePSMg_GsGJ8btM2_R668gcir1oLbfrowf02fhpTkJOS5kflky36K8dzQjMhUjeBPNXj5BLmzCQ-5dIf_er3wo"/>
+<div>
+<h4 class="font-bold text-slate-900 text-sm">Marcus Chen</h4>
+<p class="text-slate-500 text-xs font-bold uppercase tracking-wider">COO, TechLumina</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-white p-8 rounded-2xl shadow-xl border border-slate-100 relative md:translate-y-6">
+<div class="flex text-yellow-400 mb-4">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="text-slate-600 mb-8 italic">"Best cleaning service in the city. The AI scheduling makes it so easy to manage recurring visits for our loft."</p>
+<div class="flex items-center gap-4">
+<img alt="Client" class="w-12 h-12 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdQ3rTgZ3TUQ8ExMuyKoxKmtq14Yg-NvUZLeUFnTe90Hs5IwnQVlCTehFefPlCRN9lboh_y2SljiDKOZqMRkrIET5SJ6xxALxXpOhNvJKyZ6QRS5E5-pE8-4jtoy7cfpPbB6wctLDPRZGskWE1R_HD4yg3HDY6i1fLZWncg_RpdQboJB5VF1nXKNGzqSKdHa-PDPf1fBe4ucqjQsyhDq2f5um7gu5yQi01vLsLOmMutRofLZ2barOual7J4jtceTbTHJ3cEZ2UcYc"/>
+<div>
+<h4 class="font-bold text-slate-900 text-sm">Elena Rodriguez</h4>
+<p class="text-slate-500 text-xs font-bold uppercase tracking-wider">Interior Designer</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-white p-8 rounded-2xl shadow-xl border border-slate-100 relative">
+<div class="flex text-yellow-400 mb-4">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="text-slate-600 mb-8 italic">"Eco-friendly but actually effective. My home feels hospital-clean without the harsh chemical smells."</p>
+<div class="flex items-center gap-4">
+<img alt="Client" class="w-12 h-12 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDt6FXk3e37J10atxOmIAJRZBhwTZRos63SpaDKeIrQGublZkREafGHnwzQw6nJKEE6b9h2YGNmxevQtwC01ZGRoia7lpypNQcFCC33YFGRGkNYdQM1TyyKK1Q-TFKpAt09EfPGN1g3JGZquHyZnp0d2k_rMuQJ8YtYfhO2cKm-bRHhjODey2qDzbu_3X_r20LW5oHs5TOrsheSjkajgyjxEzMlbcVEBHBz32NCKsQCiYvzL1dhcvHuOxVv77UbzHFYA31fbsxpbPg"/>
+<div>
+<h4 class="font-bold text-slate-900 text-sm">James Wilson</h4>
+<p class="text-slate-500 text-xs font-bold uppercase tracking-wider">Homeowner</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-24 bg-white">
+<div class="max-w-3xl mx-auto px-4">
+<h2 class="text-4xl font-black text-center mb-12">Common Questions</h2>
+<div class="space-y-4">
+<details class="group border border-slate-200 rounded-lg p-6 bg-slate-50 open:bg-white transition-all">
+<summary class="flex justify-between items-center font-bold cursor-pointer list-none">
+<span>Are your cleaners insured?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="pt-4 text-slate-600 leading-relaxed">
+                        Yes, all our professionals are fully bonded, insured, and undergo rigorous background checks and training modules before entering any client space.
+                    </div>
+</details>
+<details class="group border border-slate-200 rounded-lg p-6 bg-slate-50 open:bg-white transition-all">
+<summary class="flex justify-between items-center font-bold cursor-pointer list-none">
+<span>What cleaning products do you use?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="pt-4 text-slate-600 leading-relaxed">
+                        We exclusively use proprietary, non-toxic, 100% biodegradable solutions paired with hospital-grade equipment like HEPA filtrated vacuums and UV-C sanitizers.
+                    </div>
+</details>
+<details class="group border border-slate-200 rounded-lg p-6 bg-slate-50 open:bg-white transition-all">
+<summary class="flex justify-between items-center font-bold cursor-pointer list-none">
+<span>How do I reschedule a booking?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="pt-4 text-slate-600 leading-relaxed">
+                        Rescheduling is easy through our mobile app or website dashboard. You can modify your appointment with as little as 24 hours notice at no extra charge.
+                    </div>
+</details>
+<details class="group border border-slate-200 rounded-lg p-6 bg-slate-50 open:bg-white transition-all">
+<summary class="flex justify-between items-center font-bold cursor-pointer list-none">
+<span>Do you offer recurring office plans?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="pt-4 text-slate-600 leading-relaxed">
+                        Absolutely. We provide tailored corporate packages with daily, weekly, or bi-weekly cycles that integrate seamlessly with your office operations.
+                    </div>
+</details>
+</div>
+</div>
+</section>
+<!-- Enhanced Bottom CTA -->
+<section class="py-24 bg-primary relative overflow-hidden">
+<div class="absolute inset-0 opacity-10">
+<svg class="h-full w-full" fill="none" preserveaspectratio="none" viewbox="0 0 100 100">
+<path d="M0 100 L100 0 L100 100 Z" fill="white"></path>
+</svg>
+</div>
+<div class="max-w-7xl mx-auto px-4 relative z-10 text-center">
+<h2 class="text-4xl md:text-5xl font-black text-white mb-8 tracking-tighter">Ready for the New Standard of Clean?</h2>
+<p class="text-emerald-50 text-xl mb-12 max-w-2xl mx-auto opacity-90">Join thousands of satisfied clients who trust Purely Polished for their high-tech sanitation needs.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<button class="bg-white text-primary hover:bg-emerald-50 px-10 py-5 rounded-lg text-lg font-black transition-all shadow-2xl">
+                    Get My Free Quote
+                </button>
+<button class="bg-primary border-2 border-emerald-400/50 text-white hover:bg-emerald-800 px-10 py-5 rounded-lg text-lg font-black transition-all">
+                    View Business Plans
+                </button>
+</div>
+<div class="mt-12 flex items-center justify-center gap-8 text-emerald-100/60 font-bold uppercase tracking-widest text-xs">
+<div class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">check_circle</span> No Long-term Contracts</div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">check_circle</span> 100% Satisfaction Guarantee</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-background-light pt-20 pb-10 border-t border-slate-200">
+<div class="max-w-7xl mx-auto px-4">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+<div>
+<div class="flex items-center gap-2 mb-6">
+<div class="flex items-center justify-center bg-primary rounded p-1">
+<span class="material-symbols-outlined text-white">grid_view</span>
+</div>
+<span class="text-xl font-extrabold tracking-tight text-primary">Purely Polished</span>
+</div>
+<p class="text-slate-500 mb-6 leading-relaxed">
+                    Redefining the standard of clean with high-tech systems and eco-friendly practices.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded bg-slate-200 flex items-center justify-center hover:bg-primary hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="w-10 h-10 rounded bg-slate-200 flex items-center justify-center hover:bg-primary hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6">Services</h4>
+<ul class="space-y-4 text-sm text-slate-500">
+<li><a class="hover:text-primary transition-colors" href="#">Home Cleaning</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Office Sanitation</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Window Cleaning</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Move-in/Move-out</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Company</h4>
+<ul class="space-y-4 text-sm text-slate-500">
+<li><a class="hover:text-primary transition-colors" href="#">About Us</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Our Standard</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Careers</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Newsletter</h4>
+<p class="text-sm text-slate-500 mb-4">Get the latest updates on modern hygiene tech.</p>
+<form class="flex flex-col gap-2">
+<input class="rounded border-slate-200 text-sm focus:border-primary focus:ring-primary" placeholder="Your email" type="email"/>
+<button class="bg-primary text-white font-bold py-2 rounded text-sm hover:bg-primary/90 transition-colors">Subscribe</button>
+</form>
+</div>
+</div>
+<div class="pt-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-bold text-slate-400 uppercase tracking-widest">
+<p>© 2024 Purely Polished. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="hover:text-slate-900" href="#">Privacy Policy</a>
+<a class="hover:text-slate-900" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
